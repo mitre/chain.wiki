@@ -1,0 +1,1 @@
+Welcome, view all our Chain documentation [here](https://github.com/mitre/caldera/wiki/Plugin:-chain)
